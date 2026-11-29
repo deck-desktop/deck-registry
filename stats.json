@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T11:41:49.881Z",
+  "generated": "2026-11-29T11:53:34.819Z",
   "packages": {
     "language:dart": {
       "stars": 0,
@@ -39,7 +39,7 @@
     },
     "plugin:canvas": {
       "stars": 0,
-      "downloads": 23
+      "downloads": 24
     },
     "plugin:claude-commands": {
       "stars": 0,
@@ -71,7 +71,7 @@
     },
     "plugin:flutter": {
       "stars": 0,
-      "downloads": 24
+      "downloads": 25
     },
     "plugin:gallery": {
       "stars": 0,
@@ -83,7 +83,7 @@
     },
     "plugin:git": {
       "stars": 0,
-      "downloads": 51
+      "downloads": 52
     },
     "plugin:kube": {
       "stars": 0,
@@ -99,7 +99,7 @@
     },
     "plugin:npm": {
       "stars": 0,
-      "downloads": 24
+      "downloads": 25
     },
     "plugin:pdf": {
       "stars": 0,
@@ -111,7 +111,7 @@
     },
     "plugin:requests": {
       "stars": 0,
-      "downloads": 28
+      "downloads": 29
     },
     "plugin:script-runner": {
       "stars": 0,
@@ -131,7 +131,7 @@
     },
     "plugin:toolbox": {
       "stars": 0,
-      "downloads": 19
+      "downloads": 20
     },
     "plugin:vault": {
       "stars": 0,
