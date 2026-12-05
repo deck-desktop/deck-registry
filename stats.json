@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T20:59:00.958Z",
+  "generated": "2026-12-05T11:54:03.081Z",
   "packages": {
     "language:dart": {
       "stars": 0,
@@ -71,7 +71,7 @@
     },
     "plugin:flutter": {
       "stars": 0,
-      "downloads": 26
+      "downloads": 27
     },
     "plugin:gallery": {
       "stars": 0,
@@ -83,7 +83,7 @@
     },
     "plugin:git": {
       "stars": 0,
-      "downloads": 53
+      "downloads": 54
     },
     "plugin:kube": {
       "stars": 0,
@@ -99,7 +99,7 @@
     },
     "plugin:npm": {
       "stars": 0,
-      "downloads": 26
+      "downloads": 27
     },
     "plugin:pdf": {
       "stars": 0,
