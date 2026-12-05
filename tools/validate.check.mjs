@@ -3,7 +3,7 @@
 //
 //   node tools/validate.check.mjs
 import assert from "node:assert/strict";
-import { checkAssets, checkLockfile, checkPermissions, checkSubmission, compareVersions, MAX_FILE, RESERVED } from "./validate.mjs";
+import { checkAssets, checkLockfile, checkPermissions, checkReplaces, checkSubmission, compareVersions, MAX_FILE, RESERVED } from "./validate.mjs";
 
 // ---- the submission ------------------------------------------------------------------------
 const good = { kind: "plugin", repo: "someone/deck-plugin-thing", tag: "v1.2.0" };
@@ -19,6 +19,16 @@ assert.ok(checkSubmission("thing", { ...good, tag: "1.2.0" }).some((e) => /tag/.
 assert.ok(checkSubmission("thing", { ...good, tag: "v1.2" }).some((e) => /tag/.test(e)), "and a whole version");
 assert.deepEqual(checkSubmission("thing", { ...good, tag: "v1.2.0-beta.1" }), [], "a pre-release version is a version");
 assert.ok(checkSubmission("thing", [good]).some((e) => /object/.test(e)));
+
+// ---- replaces: only a package of the same publisher, removed or not ---------------------------
+const pkgs = { "old-thing": { owner: { id: 7, login: "me" } }, "gone-thing": { owner: { id: 7, login: "me" }, removed: true }, theirs: { owner: { id: 9, login: "them" } } };
+const read = (id) => pkgs[id] ?? null;
+assert.deepEqual(checkReplaces(undefined, "thing", 7, read), [], "most plugins replace nothing");
+assert.deepEqual(checkReplaces(["old-thing", "gone-thing"], "thing", 7, read), [], "its own publisher's, a removed one too");
+assert.match(checkReplaces(["theirs"], "thing", 7, read)[0], /them publishes/, "never another publisher's");
+assert.match(checkReplaces(["nothing"], "thing", 7, read)[0], /not a plugin in the registry/, "nor one not published yet, which someone else could take");
+assert.match(checkReplaces(["thing"], "thing", 7, read)[0], /itself/);
+for (const bad of ["old-thing", [], [""], [1]]) assert.match(checkReplaces(bad, "thing", 7, read)[0], /list/, JSON.stringify(bad));
 
 // ---- the release's files ---------------------------------------------------------------------
 const asset = (name, size = 100) => ({ name, size, digest: `sha256:${"a".repeat(64)}` });

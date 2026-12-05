@@ -77,6 +77,8 @@ for (const p of packages) {
       // The systems it runs on, only when declared: absent means all of them.
       ...(Array.isArray(m.platforms) && m.platforms.length ? { platforms: m.platforms } : {}),
       ...(m.permissions ? { permissions: m.permissions } : {}),
+      // The plugins it takes over, checked to be its publisher's (validate.mjs): Deck offers it as their update.
+      ...(m.replaces ? { replaces: m.replaces } : {}),
       ...(p.kind === "language" ? { requires: m.requires ?? null, extensions: m.extensions ?? [] } : {}),
       files: mine.get(v.version).files,
       ...(v.iconNode ? { iconNode: v.iconNode } : {}),

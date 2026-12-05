@@ -62,6 +62,25 @@ export function checkSubmission(id, s) {
  * DECK_PERMISSIONS naming a copy. Null when neither is there: the permission checks are skipped
  * and the report says so.
  */
+/**
+ * A plugin's `replaces` (the ids it takes over: Deck removes those when it is installed, moves their
+ * data to it, and offers it to whoever has them as their update). Each must be a plugin in packages/
+ * that `owner` (a numeric GitHub id) publishes, removed or not: nobody takes over, and so deletes,
+ * another publisher's package. `read(id)` is that package's record, or null.
+ */
+export function checkReplaces(replaces, id, owner, read) {
+  if (replaces === undefined) return [];
+  if (!Array.isArray(replaces) || !replaces.length || !replaces.every((r) => typeof r === "string" && r)) {
+    return ["`replaces` must be a list of the plugin ids it takes over"];
+  }
+  return replaces.flatMap((r) => {
+    if (r === id) return [`\`replaces\` names \`${id}\` itself`];
+    const p = read(r);
+    if (!p) return [`\`replaces\` names \`${r}\`, which is not a plugin in the registry`];
+    return p.owner.id === owner ? [] : [`\`replaces\` names \`${r}\`, which ${p.owner.login} publishes; a plugin can replace only its own publisher's`];
+  });
+}
+
 export function loadPermissions() {
   const at = process.env.DECK_PERMISSIONS ?? join(root, "tools", "node_modules", "deck-plugin-sdk", "permissions.json");
   return existsSync(at) ? JSON.parse(readFileSync(at, "utf8")) : null;
@@ -207,6 +226,11 @@ export async function validate(id, submission, author) {
     }
     if (kind === "plugin" && (typeof m.minDeck !== "string" || !SEMVER.test(m.minDeck))) errors.push("`minDeck` must say which Deck it needs, such as \"1.7.0\"");
     if (m.color !== undefined && !/^#[0-9a-f]{6}$/i.test(m.color)) errors.push("`color` must be #rrggbb");
+    const replaces = kind === "plugin" ? m.replaces : undefined;
+    errors.push(...checkReplaces(replaces, id, owner.id, (r) => {
+      const at = join(root, "packages", "plugin", `${r}.json`);
+      return existsSync(at) ? JSON.parse(readFileSync(at, "utf8")) : null;
+    }));
     const icon = m.icon ?? (kind === "plugin" ? "Package" : "FileCode");
     // An icon of its own (icon.svg) or a lucide one by name. Its own is carried inline, checked
     // to be only shapes, and must be the released file: the one Deck installs.
@@ -274,6 +298,7 @@ export async function validate(id, submission, author) {
         ...(m.color ? { color: m.color } : {}),
         minDeck: kind === "plugin" ? m.minDeck : null,
         ...(permissions ? { permissions } : {}),
+        ...(replaces ? { replaces: [...new Set(replaces)] } : {}),
         ...(kind === "language" ? { requires: m.server?.command ?? m.server?.module ?? null, extensions: m.extensions ?? [] } : {}),
       },
       ...(iconNode ? { iconNode } : {}),
