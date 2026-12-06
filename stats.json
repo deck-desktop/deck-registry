@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T11:54:03.081Z",
+  "generated": "2026-12-06T11:50:53.451Z",
   "packages": {
     "language:dart": {
       "stars": 0,
@@ -51,7 +51,7 @@
     },
     "plugin:claude-status": {
       "stars": 0,
-      "downloads": 7
+      "downloads": 8
     },
     "plugin:claude-tools": {
       "stars": 0,
@@ -115,7 +115,7 @@
     },
     "plugin:script-runner": {
       "stars": 0,
-      "downloads": 7
+      "downloads": 8
     },
     "plugin:sorter": {
       "stars": 0,
