@@ -1,0 +1,112 @@
+{
+  "kind": "plugin",
+  "id": "chat-commands",
+  "repo": "deck-desktop/deck-plugin-chat-commands",
+  "owner": {
+    "id": 336637908,
+    "login": "deck-desktop",
+    "type": "Organization"
+  },
+  "publisher": {
+    "name": "Hasan Zarif",
+    "verified": true
+  },
+  "versions": [
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "publishedAt": "2026-12-12T17:20:28Z",
+      "readme": true,
+      "manifest": {
+        "name": "Chat commands",
+        "description": "A button under an agent's replies in a chat (Claude, Codex) for each command they suggest, run in a terminal of its own beside the chat.",
+        "icon": "icon.svg",
+        "color": "#4ade80",
+        "minDeck": "1.24.0",
+        "permissions": [
+          "chat",
+          "terminals"
+        ],
+        "replaces": [
+          "claude-commands"
+        ]
+      },
+      "iconSvg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDx0aXRsZT5DbGF1ZGUgY29tbWFuZHM8L3RpdGxlPgogIDxwYXRoIGQ9Ik01IDRoMTRhMiAyIDAgMCAxIDIgMnY5YTIgMiAwIDAgMS0yIDJoLThsLTUgNHYtNEg1YTIgMiAwIDAgMS0yLTJWNmEyIDIgMCAwIDEgMi0yeiIvPgogIDxwYXRoIGQ9Ik0xMCA3LjV2Nmw1LTN6Ii8+Cjwvc3ZnPgo=",
+      "files": {
+        "plugin.json": {
+          "sha256": "3303e0c929e62ad4d8d31f0c4882a8e876555535695d3eb3ea4d4f40fd2c0b33",
+          "bytes": 396
+        },
+        "plugin.js": {
+          "sha256": "9cc47addf2fb7175bcbc45a90c42441f9f67935c00832a4ce44a741908717daf",
+          "bytes": 6141
+        },
+        "icon.svg": {
+          "sha256": "0bcf77625d490789290574f62dd1cbcdaa5da210aae6dece547a4cf088d7f76d",
+          "bytes": 317
+        }
+      },
+      "points": {
+        "total": 80,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 0,
+            "fix": "Add a screenshot to README.md"
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 0,
+            "fix": "Remove chat from \"permissions\": its code never uses it"
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
+    }
+  ]
+}

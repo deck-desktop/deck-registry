@@ -336,6 +336,135 @@
           }
         ]
       }
+    },
+    {
+      "version": "1.4.0",
+      "tag": "v1.4.0",
+      "publishedAt": "2026-12-12T17:19:01Z",
+      "readme": true,
+      "manifest": {
+        "name": "App Timer",
+        "description": "Close an app after a delay or at a time, once or on chosen days.",
+        "icon": "AlarmClock",
+        "color": "#c084fc",
+        "minDeck": "1.24.0",
+        "permissions": [
+          "system"
+        ]
+      },
+      "iconNode": [
+        [
+          "circle",
+          {
+            "cx": "12",
+            "cy": "13",
+            "r": "8"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M12 9v4l2 2"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M5 3 2 6"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "m22 6-3-3"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M6.38 18.7 4 21"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M17.64 18.67 20 21"
+          }
+        ]
+      ],
+      "files": {
+        "plugin.json": {
+          "sha256": "1c32238844e4a61d5e29ed0110af1adc895ae43645bd92be82b8a7550b1e472b",
+          "bytes": 260
+        },
+        "plugin.js": {
+          "sha256": "68aafa386e716f6edfc5cee55f4fd29fb9603f89de368bbdf36069bcc959ef69",
+          "bytes": 18567
+        },
+        "mcp.js": {
+          "sha256": "ee4c86e7628b98afb95ef6e1872054dca2357797868781cdb2916637dbdd8464",
+          "bytes": 2287
+        }
+      },
+      "points": {
+        "total": 100,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
     }
   ]
 }

@@ -260,6 +260,110 @@
           }
         ]
       }
+    },
+    {
+      "version": "1.4.0",
+      "tag": "v1.4.0",
+      "publishedAt": "2026-12-12T17:26:08Z",
+      "readme": true,
+      "manifest": {
+        "name": "Script Runner",
+        "description": "Runs scripts on a schedule, here or on the VPS.",
+        "icon": "Terminal",
+        "color": "#2dd4bf",
+        "minDeck": "1.24.0",
+        "permissions": [
+          "processes",
+          "network"
+        ]
+      },
+      "iconNode": [
+        [
+          "path",
+          {
+            "d": "M12 19h8"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "m4 17 6-6-6-6"
+          }
+        ]
+      ],
+      "files": {
+        "plugin.json": {
+          "sha256": "e1c25ab6e3ed78755ae9e6a27904e92b4db68ffe69f6015d5a4f97576bd259ea",
+          "bytes": 267
+        },
+        "plugin.js": {
+          "sha256": "15cf6a2746f78072aafb46a791ce898d79805384078d8ed2267065494812902f",
+          "bytes": 19934
+        },
+        "mcp.js": {
+          "sha256": "e9454923b5a8e3f11194529b255ff305037662871b4fe2173f44a1858f033384",
+          "bytes": 2583
+        }
+      },
+      "points": {
+        "total": 100,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
     }
   ]
 }

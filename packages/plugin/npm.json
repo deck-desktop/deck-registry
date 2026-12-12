@@ -707,6 +707,124 @@
           }
         ]
       }
+    },
+    {
+      "version": "1.5.0",
+      "tag": "v1.5.0",
+      "publishedAt": "2026-12-12T17:24:21Z",
+      "readme": true,
+      "manifest": {
+        "name": "Scripts",
+        "description": "Run a package.json script, watch its output, and stop or restart it from the footer.",
+        "icon": "Package",
+        "color": "#ef4444",
+        "minDeck": "1.24.0",
+        "permissions": [
+          "files",
+          "processes",
+          "terminals",
+          "deck"
+        ]
+      },
+      "iconNode": [
+        [
+          "path",
+          {
+            "d": "M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M12 22V12"
+          }
+        ],
+        [
+          "polyline",
+          {
+            "points": "3.29 7 12 12 20.71 7"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "m7.5 4.27 9 5.15"
+          }
+        ]
+      ],
+      "files": {
+        "plugin.json": {
+          "sha256": "f4723981c31ccb6b3162d890253a45fcf39489263a93fa414e9ba2fa8e04ccb8",
+          "bytes": 314
+        },
+        "plugin.js": {
+          "sha256": "9325ef3fabc106c6f3a59c18d8fd1a85bea1de43a9de80f3bcd7c351bf5f3e5b",
+          "bytes": 24550
+        },
+        "mcp.js": {
+          "sha256": "aaddd8bfab966bf0d94cc5d1e4ce1b75fabeb88c96da424dec1278c772b2f018",
+          "bytes": 11530
+        }
+      },
+      "points": {
+        "total": 100,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
     }
   ]
 }

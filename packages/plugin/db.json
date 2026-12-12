@@ -369,6 +369,116 @@
           }
         ]
       }
+    },
+    {
+      "version": "2.2.1",
+      "tag": "v2.2.1",
+      "publishedAt": "2026-12-12T17:21:53Z",
+      "readme": true,
+      "manifest": {
+        "name": "Databases",
+        "description": "Browse SQLite files, Postgres, MySQL, SQL Server, Redis and MongoDB, and run queries against them.",
+        "icon": "Database",
+        "color": "#818cf8",
+        "minDeck": "1.15.0",
+        "permissions": [
+          "files",
+          "processes",
+          "network"
+        ]
+      },
+      "iconNode": [
+        [
+          "ellipse",
+          {
+            "cx": "12",
+            "cy": "5",
+            "rx": "9",
+            "ry": "3"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M3 5V19A9 3 0 0 0 21 19V5"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M3 12A9 3 0 0 0 21 12"
+          }
+        ]
+      ],
+      "files": {
+        "plugin.json": {
+          "sha256": "e92e9de18203106f3e5eaf06b6febc96c61ee53b2712ab9615a3932c2e46fac1",
+          "bytes": 316
+        },
+        "plugin.js": {
+          "sha256": "a19a94407ecfb9438b6d473ee893d60da6733d1df5d8c48b61fbb0d6e1646748",
+          "bytes": 176782
+        }
+      },
+      "points": {
+        "total": 100,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
     }
   ]
 }

@@ -153,6 +153,107 @@
           }
         ]
       }
+    },
+    {
+      "version": "1.3.0",
+      "tag": "v1.3.0",
+      "publishedAt": "2026-12-12T17:25:27Z",
+      "readme": true,
+      "manifest": {
+        "name": "Power Timer",
+        "description": "Shut down, restart, sleep, hibernate or lock the PC after a delay or at a time.",
+        "icon": "Power",
+        "color": "#f43f5e",
+        "minDeck": "1.24.0",
+        "permissions": []
+      },
+      "iconNode": [
+        [
+          "path",
+          {
+            "d": "M12 2v10"
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M18.4 6.6a9 9 0 1 1-12.77.04"
+          }
+        ]
+      ],
+      "files": {
+        "plugin.json": {
+          "sha256": "2081d358e1a35970bda244ec79963eddc72c8044bcc1cea89458ca5304e838a0",
+          "bytes": 258
+        },
+        "plugin.js": {
+          "sha256": "ea3a88c8b244fd5af9150aa8c53f9da1a624dbb96059d7cca9f21bd51b5d8cd7",
+          "bytes": 16053
+        },
+        "mcp.js": {
+          "sha256": "39cdb86adaea96aa9406a2ea677386772b524f2afbc857fe831a5301d5a44383",
+          "bytes": 2316
+        }
+      },
+      "points": {
+        "total": 100,
+        "checks": [
+          {
+            "id": "readme-media",
+            "label": "The README shows it, with a screenshot or other image",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "changelog",
+            "label": "It has a changelog",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "license",
+            "label": "It has an open-source licence",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "lockfile",
+            "label": "Its lockfile installs only from npm, every package with a hash",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "build-verified",
+            "label": "The registry rebuilt it from its source and got the same files",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "permissions",
+            "label": "It says what it uses",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "least-privilege",
+            "label": "It asks for nothing it does not use",
+            "max": 10,
+            "got": 10
+          },
+          {
+            "id": "typechecks",
+            "label": "It type-checks",
+            "max": 20,
+            "got": 20
+          },
+          {
+            "id": "up-to-date",
+            "label": "It is built with a current SDK",
+            "max": 10,
+            "got": 10
+          }
+        ]
+      }
     }
   ]
 }
