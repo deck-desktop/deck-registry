@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:38:29.766Z",
+  "generated": "2026-12-12T18:06:43.374Z",
   "packages": {
     "language:dart": {
       "stars": 0,
@@ -31,31 +31,31 @@
     },
     "plugin:app-timer": {
       "stars": 1,
-      "downloads": 7
+      "downloads": 9
     },
     "plugin:calendar": {
       "stars": 0,
-      "downloads": 6
+      "downloads": 8
     },
     "plugin:canvas": {
       "stars": 0,
-      "downloads": 25
+      "downloads": 27
     },
-    "plugin:claude-commands": {
+    "plugin:chat-commands": {
       "stars": 0,
-      "downloads": 3
+      "downloads": 6
     },
-    "plugin:claude-next": {
+    "plugin:chat-next": {
       "stars": 0,
-      "downloads": 3
+      "downloads": 6
     },
-    "plugin:claude-status": {
+    "plugin:chat-status": {
       "stars": 0,
-      "downloads": 8
+      "downloads": 13
     },
-    "plugin:claude-tools": {
+    "plugin:chat-tools": {
       "stars": 0,
-      "downloads": 3
+      "downloads": 6
     },
     "plugin:clock": {
       "stars": 0,
@@ -63,19 +63,19 @@
     },
     "plugin:db": {
       "stars": 0,
-      "downloads": 21
+      "downloads": 22
     },
     "plugin:files": {
       "stars": 0,
-      "downloads": 29
+      "downloads": 31
     },
     "plugin:flutter": {
       "stars": 0,
-      "downloads": 27
+      "downloads": 29
     },
     "plugin:gallery": {
       "stars": 0,
-      "downloads": 21
+      "downloads": 23
     },
     "plugin:games": {
       "stars": 0,
@@ -83,15 +83,15 @@
     },
     "plugin:git": {
       "stars": 0,
-      "downloads": 55
+      "downloads": 58
     },
     "plugin:kube": {
       "stars": 0,
-      "downloads": 11
+      "downloads": 13
     },
     "plugin:music": {
       "stars": 0,
-      "downloads": 18
+      "downloads": 19
     },
     "plugin:notes": {
       "stars": 0,
@@ -99,35 +99,35 @@
     },
     "plugin:npm": {
       "stars": 0,
-      "downloads": 28
+      "downloads": 29
     },
     "plugin:pdf": {
       "stars": 0,
-      "downloads": 10
+      "downloads": 12
     },
     "plugin:power-timer": {
       "stars": 0,
-      "downloads": 3
+      "downloads": 5
     },
     "plugin:requests": {
       "stars": 0,
-      "downloads": 31
+      "downloads": 33
     },
     "plugin:script-runner": {
       "stars": 0,
-      "downloads": 8
+      "downloads": 10
     },
     "plugin:sorter": {
       "stars": 0,
-      "downloads": 9
+      "downloads": 12
     },
     "plugin:sound": {
       "stars": 0,
-      "downloads": 13
+      "downloads": 15
     },
     "plugin:startup": {
       "stars": 0,
-      "downloads": 6
+      "downloads": 8
     },
     "plugin:toolbox": {
       "stars": 0,
@@ -135,7 +135,7 @@
     },
     "plugin:vault": {
       "stars": 0,
-      "downloads": 19
+      "downloads": 21
     }
   }
 }
