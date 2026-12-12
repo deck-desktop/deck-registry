@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T18:36:39.101Z",
+  "generated": "2026-12-12T17:37:55.729Z",
   "schema": 2,
   "plugins": [
     {
@@ -738,13 +738,13 @@
     {
       "kind": "plugin",
       "id": "pdf",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "publisher": {
         "name": "Hasan Zarif",
         "verified": true
       },
       "signature": null,
-      "readme": "https://raw.githubusercontent.com/deck-desktop/deck-plugin-pdf/v0.2.2/README.md",
+      "readme": "https://raw.githubusercontent.com/deck-desktop/deck-plugin-pdf/v0.3.0/README.md",
       "name": "PDF",
       "description": "View PDFs, highlight, draw and add text and images on them, fill their forms, and retype their text in its own font.",
       "icon": "FileText",
@@ -756,14 +756,14 @@
       ],
       "files": {
         "plugin.json": {
-          "url": "https://github.com/deck-desktop/deck-plugin-pdf/releases/download/v0.2.2/plugin.json",
-          "sha256": "979056bf5e3068877161a14c0cb7cd0214d840b84368260eee8229ca4643f471",
+          "url": "https://github.com/deck-desktop/deck-plugin-pdf/releases/download/v0.3.0/plugin.json",
+          "sha256": "23ae6d0ef23ac6ec244c2d437ceb18ad297a802cfaa7512a9a895da04609441a",
           "bytes": 313
         },
         "plugin.js": {
-          "url": "https://github.com/deck-desktop/deck-plugin-pdf/releases/download/v0.2.2/plugin.js",
-          "sha256": "82458f9876027a19d7d190b32ea5589e0e7e43593ab680c817e0341007fef9d6",
-          "bytes": 5212418
+          "url": "https://github.com/deck-desktop/deck-plugin-pdf/releases/download/v0.3.0/plugin.js",
+          "sha256": "a0e3beebfc6ad2e3ef02c464856e321e31ab98e404c25415c35ef65f1d4675a5",
+          "bytes": 5213582
         }
       },
       "iconNode": [

@@ -1,0 +1,84 @@
+{
+  "schema": 3,
+  "kind": "plugin",
+  "id": "npm",
+  "version": "1.5.0",
+  "readme": "https://raw.githubusercontent.com/deck-desktop/deck-plugin-npm/v1.5.0/README.md",
+  "signature": null,
+  "files": {
+    "plugin.json": {
+      "url": "https://github.com/deck-desktop/deck-plugin-npm/releases/download/v1.5.0/plugin.json",
+      "sha256": "f4723981c31ccb6b3162d890253a45fcf39489263a93fa414e9ba2fa8e04ccb8",
+      "bytes": 314
+    },
+    "plugin.js": {
+      "url": "https://github.com/deck-desktop/deck-plugin-npm/releases/download/v1.5.0/plugin.js",
+      "sha256": "9325ef3fabc106c6f3a59c18d8fd1a85bea1de43a9de80f3bcd7c351bf5f3e5b",
+      "bytes": 24550
+    },
+    "mcp.js": {
+      "url": "https://github.com/deck-desktop/deck-plugin-npm/releases/download/v1.5.0/mcp.js",
+      "sha256": "aaddd8bfab966bf0d94cc5d1e4ce1b75fabeb88c96da424dec1278c772b2f018",
+      "bytes": 11530
+    }
+  },
+  "points": {
+    "total": 100,
+    "checks": [
+      {
+        "id": "readme-media",
+        "label": "The README shows it, with a screenshot or other image",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "changelog",
+        "label": "It has a changelog",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "license",
+        "label": "It has an open-source licence",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "lockfile",
+        "label": "Its lockfile installs only from npm, every package with a hash",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "build-verified",
+        "label": "The registry rebuilt it from its source and got the same files",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "permissions",
+        "label": "It says what it uses",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "least-privilege",
+        "label": "It asks for nothing it does not use",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "typechecks",
+        "label": "It type-checks",
+        "max": 20,
+        "got": 20
+      },
+      {
+        "id": "up-to-date",
+        "label": "It is built with a current SDK",
+        "max": 10,
+        "got": 10
+      }
+    ]
+  }
+}

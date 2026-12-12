@@ -1,0 +1,86 @@
+{
+  "schema": 3,
+  "kind": "plugin",
+  "id": "chat-next",
+  "version": "1.1.0",
+  "readme": "https://raw.githubusercontent.com/deck-desktop/deck-plugin-chat-next/v1.1.0/README.md",
+  "signature": null,
+  "files": {
+    "plugin.json": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-next/releases/download/v1.1.0/plugin.json",
+      "sha256": "9ce3431184992a503312a2ba0874b41060359ea0ef2a2876c795851a003a1b2e",
+      "bytes": 379
+    },
+    "plugin.js": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-next/releases/download/v1.1.0/plugin.js",
+      "sha256": "96fb246c6e5e59968b1781cdb1c3c3af1812c3e2cb1348fa478a9b082a587198",
+      "bytes": 6824
+    },
+    "icon.svg": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-next/releases/download/v1.1.0/icon.svg",
+      "sha256": "d936c39940c5dc484f1482a9bc5250aac40b4619457b7fd72b1a2848e4caddc9",
+      "bytes": 331
+    }
+  },
+  "points": {
+    "total": 80,
+    "checks": [
+      {
+        "id": "readme-media",
+        "label": "The README shows it, with a screenshot or other image",
+        "max": 10,
+        "got": 0,
+        "fix": "Add a screenshot to README.md"
+      },
+      {
+        "id": "changelog",
+        "label": "It has a changelog",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "license",
+        "label": "It has an open-source licence",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "lockfile",
+        "label": "Its lockfile installs only from npm, every package with a hash",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "build-verified",
+        "label": "The registry rebuilt it from its source and got the same files",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "permissions",
+        "label": "It says what it uses",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "least-privilege",
+        "label": "It asks for nothing it does not use",
+        "max": 10,
+        "got": 0,
+        "fix": "Remove chat, processes from \"permissions\": its code never uses them"
+      },
+      {
+        "id": "typechecks",
+        "label": "It type-checks",
+        "max": 20,
+        "got": 20
+      },
+      {
+        "id": "up-to-date",
+        "label": "It is built with a current SDK",
+        "max": 10,
+        "got": 10
+      }
+    ]
+  }
+}

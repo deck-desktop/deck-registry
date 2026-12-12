@@ -1,0 +1,86 @@
+{
+  "schema": 3,
+  "kind": "plugin",
+  "id": "chat-commands",
+  "version": "1.1.0",
+  "readme": "https://raw.githubusercontent.com/deck-desktop/deck-plugin-chat-commands/v1.1.0/README.md",
+  "signature": null,
+  "files": {
+    "plugin.json": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-commands/releases/download/v1.1.0/plugin.json",
+      "sha256": "3303e0c929e62ad4d8d31f0c4882a8e876555535695d3eb3ea4d4f40fd2c0b33",
+      "bytes": 396
+    },
+    "plugin.js": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-commands/releases/download/v1.1.0/plugin.js",
+      "sha256": "9cc47addf2fb7175bcbc45a90c42441f9f67935c00832a4ce44a741908717daf",
+      "bytes": 6141
+    },
+    "icon.svg": {
+      "url": "https://github.com/deck-desktop/deck-plugin-chat-commands/releases/download/v1.1.0/icon.svg",
+      "sha256": "0bcf77625d490789290574f62dd1cbcdaa5da210aae6dece547a4cf088d7f76d",
+      "bytes": 317
+    }
+  },
+  "points": {
+    "total": 80,
+    "checks": [
+      {
+        "id": "readme-media",
+        "label": "The README shows it, with a screenshot or other image",
+        "max": 10,
+        "got": 0,
+        "fix": "Add a screenshot to README.md"
+      },
+      {
+        "id": "changelog",
+        "label": "It has a changelog",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "license",
+        "label": "It has an open-source licence",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "lockfile",
+        "label": "Its lockfile installs only from npm, every package with a hash",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "build-verified",
+        "label": "The registry rebuilt it from its source and got the same files",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "permissions",
+        "label": "It says what it uses",
+        "max": 10,
+        "got": 10
+      },
+      {
+        "id": "least-privilege",
+        "label": "It asks for nothing it does not use",
+        "max": 10,
+        "got": 0,
+        "fix": "Remove chat from \"permissions\": its code never uses it"
+      },
+      {
+        "id": "typechecks",
+        "label": "It type-checks",
+        "max": 20,
+        "got": 20
+      },
+      {
+        "id": "up-to-date",
+        "label": "It is built with a current SDK",
+        "max": 10,
+        "got": 10
+      }
+    ]
+  }
+}
