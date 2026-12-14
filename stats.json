@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T17:35:36.271Z",
+  "generated": "2026-12-14T19:08:26.955Z",
   "packages": {
     "language:dart": {
       "stars": 0,
@@ -39,23 +39,23 @@
     },
     "plugin:canvas": {
       "stars": 0,
-      "downloads": 28
+      "downloads": 31
     },
     "plugin:chat-commands": {
       "stars": 0,
-      "downloads": 7
+      "downloads": 8
     },
     "plugin:chat-next": {
       "stars": 0,
-      "downloads": 7
+      "downloads": 8
     },
     "plugin:chat-status": {
       "stars": 0,
-      "downloads": 14
+      "downloads": 15
     },
     "plugin:chat-tools": {
       "stars": 0,
-      "downloads": 6
+      "downloads": 7
     },
     "plugin:clock": {
       "stars": 0,
@@ -63,19 +63,19 @@
     },
     "plugin:db": {
       "stars": 0,
-      "downloads": 22
+      "downloads": 25
     },
     "plugin:files": {
       "stars": 0,
-      "downloads": 32
+      "downloads": 34
     },
     "plugin:flutter": {
       "stars": 0,
-      "downloads": 30
+      "downloads": 31
     },
     "plugin:gallery": {
       "stars": 0,
-      "downloads": 24
+      "downloads": 26
     },
     "plugin:games": {
       "stars": 0,
@@ -83,7 +83,7 @@
     },
     "plugin:git": {
       "stars": 0,
-      "downloads": 59
+      "downloads": 61
     },
     "plugin:kube": {
       "stars": 0,
@@ -91,19 +91,19 @@
     },
     "plugin:music": {
       "stars": 0,
-      "downloads": 19
+      "downloads": 20
     },
     "plugin:notes": {
       "stars": 0,
-      "downloads": 23
+      "downloads": 24
     },
     "plugin:npm": {
       "stars": 0,
-      "downloads": 29
+      "downloads": 31
     },
     "plugin:pdf": {
       "stars": 0,
-      "downloads": 12
+      "downloads": 15
     },
     "plugin:power-timer": {
       "stars": 0,
@@ -111,7 +111,7 @@
     },
     "plugin:requests": {
       "stars": 0,
-      "downloads": 34
+      "downloads": 36
     },
     "plugin:script-runner": {
       "stars": 0,
@@ -119,11 +119,11 @@
     },
     "plugin:sorter": {
       "stars": 0,
-      "downloads": 13
+      "downloads": 14
     },
     "plugin:sound": {
       "stars": 0,
-      "downloads": 16
+      "downloads": 18
     },
     "plugin:startup": {
       "stars": 0,
@@ -135,7 +135,7 @@
     },
     "plugin:vault": {
       "stars": 0,
-      "downloads": 22
+      "downloads": 24
     }
   }
 }
