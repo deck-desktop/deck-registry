@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T17:37:55.729Z",
+  "generated": "2026-12-24T13:31:04.070Z",
   "schema": 3,
   "plugins": [
     {
@@ -559,7 +559,7 @@
     {
       "kind": "plugin",
       "id": "git",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "publisher": {
         "name": "Hasan Zarif",
         "verified": true
@@ -601,8 +601,8 @@
         ]
       ],
       "repo": "deck-desktop/deck-plugin-git",
-      "detail": "details/plugin/git/1.12.0.json",
-      "published": "2026-12-12T17:23:20Z",
+      "detail": "details/plugin/git/1.13.0.json",
+      "published": "2026-12-24T13:25:57Z",
       "points": 100
     },
     {
